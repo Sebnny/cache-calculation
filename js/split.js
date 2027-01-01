@@ -91,7 +91,7 @@ function drawSplit() {
     )
     .join('');
   $('sPos').textContent = `Step ${st} of 6`;
-  $('sBack').disabled = st <= 1;
+  $('sFirst').disabled = $('sBack').disabled = st <= 1;
   $('sNext').disabled = st >= 6;
   $('after').hidden = st < 6;
   $('wait').hidden = st >= 6;

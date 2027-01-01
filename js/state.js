@@ -44,7 +44,7 @@ let S = {
   pol: 'LRU',
   fmt: 16,
   addr: '16339C',
-  step: 6,
+  step: 1,
   sub: 'move',
   seq: PRE[0].s,
   at: 2,
